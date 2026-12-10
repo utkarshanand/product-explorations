@@ -36,3 +36,6 @@
 .cover-link{align-self:start}.entry h3{font-size:25px}.entry .actions{gap:8px}
 .journal-art{gap:12px}.journal-art figure{flex-basis:104px}
 }
+
+/* Collection: continuous paper surface, like an archival catalogue. */
+.collection{background:transparent;border-color:var(--line)}
