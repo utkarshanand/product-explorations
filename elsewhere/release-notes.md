@@ -1,4 +1,16 @@
-# Elsewhere release notes
+# Elsewhere — Release Journal
+
+## Elsewhere v0.1.1 — Finding our character
+December 10, 2026
+
+The first version was useful, but the illustrations felt a little forced. The redesign explores a curated, independent research-notebook aesthetic, grounded in aerial and archival visual references.
+
+- Curated homepage and dedicated investigation page, with illustrative Field Notes.
+- A personal creator note and standalone founding principles.
+- Two AI-generated collages inspired by aerial survey imagery, motion studies and botanical photography.
+- Release Journal, shared design system, and responsive layout.
+
+The investigation remains v0.1.0. Its methodology is unchanged and independent testing remains outstanding. See [art direction](art-direction.md) for visual references.
 
 ## 0.1.0 — The patterns beneath
 December 10, 2026 · Experimental
