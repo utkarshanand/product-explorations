@@ -1,5 +1,11 @@
 # Elsewhere — Release Journal
 
+## Elsewhere v0.1.2 — A little breathing room.
+December 10, 2026
+
+Adjusted artwork layout and proportions across the homepage and investigation. Journal artwork is now compact, with full-size images available on click. No change to the investigation methodology.
+
+
 ## Elsewhere v0.1.1 — Finding our character
 December 10, 2026
 
