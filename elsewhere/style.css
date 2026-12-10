@@ -39,3 +39,7 @@
 
 /* Collection: continuous paper surface, like an archival catalogue. */
 .collection{background:transparent;border-color:var(--line)}
+
+/* Keep editorial content on the same warm paper throughout. */
+.collection,.sample,pre{background:var(--paper);border-color:var(--line)}
+.sample{box-shadow:none}
