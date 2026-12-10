@@ -1,5 +1,11 @@
 # Elsewhere — Release Journal
 
+## Elsewhere v0.1.3 — A warmer shade of paper.
+December 10, 2026
+
+Warmed the shared paper background, secondary surfaces and borders to complement the archival artwork. Investigation unchanged.
+
+
 ## Elsewhere v0.1.2 — A little breathing room.
 December 10, 2026
 
