@@ -1,0 +1,44 @@
+{
+  "goal": "Help PMs make sense of product knowledge and preserve the reasoning behind new decisions.",
+  "scenario": "Synthetic secure external document sharing for lawyers; minimum friction, authorized access, no manual signup is a PM judgment; email verification not decided.",
+  "scope": [
+    "one shared store",
+    "Intent capture and human confirmation",
+    "Signal natural question and grounded investigation",
+    "new decision available to subsequent investigation"
+  ],
+  "state": {
+    "schema": "implemented",
+    "store": "implemented; 8 in-memory checks passed before relocation",
+    "capture": "manual lab implemented; browser unverified",
+    "retrieval": "semantic adapter and link traversal implemented; 4 mocked-vector checks passed before relocation",
+    "live_embeddings": "unverified",
+    "rag": "not implemented",
+    "handoff": "not implemented",
+    "ai_capture": "not implemented"
+  },
+  "next_action": "Verify browser and live embedding behavior, then implement bounded RAG with validated citations; record results and update this file.",
+  "open_decisions": [
+    "LLM provider/runtime and cost",
+    "relevance threshold based on evaluation"
+  ],
+  "deferred": [
+    "employee recommendations",
+    "enterprise connectors",
+    "production authorization and tenancy",
+    "unbounded agents"
+  ],
+  "canonical_root": "intent-signal/",
+  "legacy_paths": "Public demos and earlier lab paths preserved; do not develop duplicate copies.",
+  "references": [
+    "ARCHITECTURE.md",
+    "DECISIONS.md",
+    "EVALUATION.md"
+  ],
+  "constraints": [
+    "synthetic data only",
+    "no secrets in browser",
+    "no automatic approval",
+    "no unsupported claims"
+  ]
+}
