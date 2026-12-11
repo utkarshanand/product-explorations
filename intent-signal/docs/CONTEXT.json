@@ -13,16 +13,16 @@
     "capture": "manual lab implemented; browser unverified",
     "retrieval": "semantic adapter and link traversal implemented; 4 mocked-vector checks passed before relocation",
     "live_embeddings": "unverified",
-    "rag": "Orchestration and local WebLLM adapter wired to Signal; 6 mocked checks passed; real inference unverified",
+    "rag": "Experimental orchestration retained, disconnected from public UI. Live trial returned Invalid investigation plan.",
     "handoff": "Implemented same-origin unresolved report transfer with source reference validation; browser roundtrip unverified",
-    "ai_capture": "Conversational draft, clarification and human confirmation wired; 6 capture/handoff validation checks passed; live inference unverified",
+    "ai_capture": "Experimental adapter retained; public UI manual and example capture only.",
     "component_tests": "24 checks rerun successfully against committed source in JS harness",
     "integration": "Code-level loop passed using real keyword retrieval, mocked LLM, in-memory storage; browser and live models not verified",
-    "guided": "Default scripted fixture-based investigation and editable decision draft; no model download; syntax checked; browser unverified",
+    "guided": "Curated fixed investigation and editable example decision; real shared store, manual capture, handoff and keyword search.",
     "ui": "Minimal shared visual system with progressive disclosure",
-    "orientation": "Compact product entry points and knowledge-loop explanation; findings use plain-language implications with expandable source references. Both apps expose the shared workflow, explicit handoff receipt and save-to-Signal feedback; Signal surfaces actual saved decisions separately from its scripted demo. Intent opens as a standalone decision workspace, with optional example, manual capture and opt-in local AI. Signal handoff is explicitly activated by its transition link; shared-knowledge note replaces numbered flow. Explicit prepared-demo vs live mode labels, no-download manual/keyword paths, local setup and stage feedback near controls, busy-state lock and error recovery; actual model/browser behavior still unverified."
+    "orientation": "One clearly labeled fictional scenario, plain-language findings with sources, standalone decision capture, optional handoff and searchable saved records. No model downloads."
   },
-  "next_action": "Verify guided browser roundtrip and redirects; test live model synthesis quality before claiming validated results.",
+  "next_action": "Validate browser guided investigation → capture → save → return and search; publish prototype narrative.",
   "open_decisions": [
     "relevance threshold based on evaluation",
     "model changes only if minimum product experience fails"
@@ -47,9 +47,9 @@
     "no unsupported claims",
     "preserve existing public URLs; release only after end-to-end validation",
     "no paid API or hosting required for experiment; prioritize knowledge architecture and usability over speed or model optimization",
-    "No model downloads by default; live AI explicitly opt-in; scripted example clearly labeled."
+    "No AI inference or model downloads in public prototype; distinguish prepared findings from real storage and retrieval."
   ],
   "blockers": [
-    "Test environment cannot resolve GitHub or download model weights; live browser integration unverified"
+    "Live model failed plan validation; AI deferred. Browser end-to-end verification pending."
   ]
 }
