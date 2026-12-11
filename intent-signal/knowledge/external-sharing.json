@@ -43,5 +43,26 @@
     "text": "Existing document access requires an internal authenticated session. External identity verification support has not been established.",
     "source": "Fictional engineering note for testing",
     "revision": 1
+  },
+  {
+    "id": "CON-002",
+    "type": "constraint",
+    "text": "Every external document access must be attributable to a verified identity in the audit trail.",
+    "source": "Fictional security policy",
+    "revision": 1
+  },
+  {
+    "id": "ENG-002",
+    "type": "constraint",
+    "text": "Current document permissions are designed for internal users; document-scoped external grants have not been validated.",
+    "source": "Fictional engineering note",
+    "revision": 1
+  },
+  {
+    "id": "EVID-002",
+    "type": "evidence",
+    "text": "Outside counsel needs to comment on individual passages without creating a separate annotated copy.",
+    "source": "Synthetic customer discovery",
+    "revision": 1
   }
 ]

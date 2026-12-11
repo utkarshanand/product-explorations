@@ -19,3 +19,5 @@ RAG orchestration uses an injected model adapter so model choice can change inde
 | Browser-local Qwen + WebLLM | No paid API; enough model capability to test knowledge workflow | WebGPU and model download required; quality/speed unverified |
 | Prioritize knowledge architecture over optimization | Experiment tests end-user value, not model benchmarks | Minimum groundedness and usability still required |
 | Temporary unresolved report handoff | Close loop without backend | Single browser; report not persisted as a first-class record yet |
+
+| Restore guided decision decomposition | Intent should help people navigate choices, not only record them | Five curated scenario questions and illustrative relationships; arbitrary requests remain manual until real AI is validated |
