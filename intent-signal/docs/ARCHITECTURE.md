@@ -7,7 +7,7 @@ flowchart LR
  C --> D[Decision + why]
  D --> K[(Shared store)]
 ```
-Today: manual decision and rationale inputs with optional links. Target: conversational AI extraction and human confirmation; no mandatory schema-shaped form.
+Today: conversational local AI draft and clarification, editable decision and rationale, optional linked context, explicit human confirmation. Manual fallback remains. Live inference unverified.
 
 ## 2. Knowledge is connected
 ```mermaid
@@ -45,4 +45,7 @@ flowchart LR
  G --> V[Validate citations and disclose gaps]
  V --> H[Human decision]
 ```
-Retrieval finds information; augmentation supplies it to the model; generation interprets it. Implemented provider-independent orchestration: model proposes queries, original question always searched, up to four initial searches and one follow-up, deduplicated records, source-ID validation and unresolved status. A real model adapter and UI integration remain pending. Citation existence does not establish factual support. [Investigation engine](../knowledge/investigation.js). Provider and runtime remain open. Never put secret API keys in browser code. Actual live embeddings and LLM integration are not verified.
+Retrieval finds information; augmentation supplies it to the model; generation interprets it. Implemented provider-independent orchestration: model proposes queries, original question always searched, up to four initial searches and one follow-up, deduplicated records, source-ID validation and unresolved status. Local WebLLM model adapter and Signal UI integration implemented; live inference unverified. Citation existence does not establish factual support. [Investigation engine](../knowledge/investigation.js). Browser WebGPU runs Qwen2.5-1.5B-Instruct-q4f16_1-MLC via WebLLM 0.2.79; model download required. No paid API. Never put secret API keys in browser code. Actual live embeddings and LLM integration are not verified.
+
+## 5. Close the loop
+Signal sends an unresolved investigation to Intent via same-origin localStorage. Intent resolves cited source revisions, receives human decision and why, and drafts linked records. Human confirms before saving. Subsequent Signal searches read the shared store. Raw investigation report is temporary; supporting source links are persisted. Browser roundtrip remains unverified.
