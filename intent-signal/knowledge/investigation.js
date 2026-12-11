@@ -1,4 +1,4 @@
-function makeInvestigator(retrieval,generate){
+function makeInvestigator(retrieval,generate,onProgress=()=>{}){
  const unique=xs=>[...new Set(xs)];
  const validText=x=>typeof x==="string"&&x.trim().length>0;
  async function investigate(question,{mode="semantic"}={}){
@@ -6,7 +6,7 @@ function makeInvestigator(retrieval,generate){
   const q=question.trim(), records=new Map(), searches=[];
   const plan=await generate("plan",{question:q});
   if(!Array.isArray(plan.queries)||plan.queries.some(x=>!validText(x)))throw Error("Invalid investigation plan");
-  async function search(query){if(searches.includes(query)||searches.length>=5)return;searches.push(query);const result=await retrieval.search(query,{mode,limit:3});for(const {record:r} of [...result.matches,...result.linked])records.set(r.id+"@"+r.revision,r);}
+  async function search(query){if(searches.includes(query)||searches.length>=5)return;searches.push(query);onProgress("Searching shared knowledge · search "+searches.length+" of up to 5…");const result=await retrieval.search(query,{mode,limit:3});for(const {record:r} of [...result.matches,...result.linked])records.set(r.id+"@"+r.revision,r);}
   for(const query of unique([q,...plan.queries.map(s=>s.trim())]).slice(0,4))await search(query);
   const review=await generate("review",{question:q,records:[...records.values()],searches:[...searches]});
   if(review.followup!==null&&!validText(review.followup))throw Error("Invalid follow-up");
