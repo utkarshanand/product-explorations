@@ -29,7 +29,7 @@
     "unbounded agents"
   ],
   "canonical_root": "intent-signal/",
-  "legacy_paths": "Public demos and earlier lab paths preserved; do not develop duplicate copies.",
+  "legacy_paths": "Original public demos retained at /intent/ and /signal/ with their dependencies and baseline docs; redundant development copies removed. Main unchanged. Public link targets checked in source; live HTTP verification unavailable.",
   "references": [
     "ARCHITECTURE.md",
     "DECISIONS.md",
