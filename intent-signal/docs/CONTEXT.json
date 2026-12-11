@@ -15,9 +15,11 @@
     "live_embeddings": "unverified",
     "rag": "Orchestration and local WebLLM adapter wired to Signal; 6 mocked checks passed; real inference unverified",
     "handoff": "Implemented same-origin unresolved report transfer with source reference validation; browser roundtrip unverified",
-    "ai_capture": "Conversational draft, clarification and human confirmation wired; 6 capture/handoff validation checks passed; live inference unverified"
+    "ai_capture": "Conversational draft, clarification and human confirmation wired; 6 capture/handoff validation checks passed; live inference unverified",
+    "component_tests": "24 checks rerun successfully against committed source in JS harness",
+    "integration": "Code-level loop passed using real keyword retrieval, mocked LLM, in-memory storage; browser and live models not verified"
   },
-  "next_action": "Run relocated tests and browser smoke test on compatible WebGPU hardware; verify model load, capture, investigation, handoff, next retrieval. Compare structured knowledge with equivalent flat documentation using same model after MVP works. Preserve existing URLs until release gate passes.",
+  "next_action": "Run actual browser smoke test on WebGPU-capable desktop with internet. Verify model loading, semantic retrieval, grounded output, human confirmation, handoff and reload. Do not release until verified.",
   "open_decisions": [
     "relevance threshold based on evaluation",
     "model changes only if minimum product experience fails"
@@ -42,5 +44,8 @@
     "no unsupported claims",
     "preserve existing public URLs; release only after end-to-end validation",
     "no paid API or hosting required for experiment; prioritize knowledge architecture and usability over speed or model optimization"
+  ],
+  "blockers": [
+    "Test environment cannot resolve GitHub or download model weights; live browser integration unverified"
   ]
 }
