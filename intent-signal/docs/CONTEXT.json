@@ -13,11 +13,11 @@
     "capture": "manual lab implemented; browser unverified",
     "retrieval": "semantic adapter and link traversal implemented; 4 mocked-vector checks passed before relocation",
     "live_embeddings": "unverified",
-    "rag": "not implemented",
+    "rag": "provider-independent orchestration implemented; 6 mocked checks passed; no live LLM",
     "handoff": "not implemented",
     "ai_capture": "not implemented"
   },
-  "next_action": "Verify browser and live embedding behavior, then implement bounded RAG with validated citations; record results and update this file.",
+  "next_action": "Wire a real local/server model adapter, verify live embedding and browser behavior, then test full investigation and Intent handoff. Do not replace public demos until validated.",
   "open_decisions": [
     "LLM provider/runtime and cost",
     "relevance threshold based on evaluation"
@@ -39,6 +39,7 @@
     "synthetic data only",
     "no secrets in browser",
     "no automatic approval",
-    "no unsupported claims"
+    "no unsupported claims",
+    "preserve existing public URLs; release only after end-to-end validation"
   ]
 }
