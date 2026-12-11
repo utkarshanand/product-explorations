@@ -13,14 +13,14 @@
     "capture": "manual lab implemented; browser unverified",
     "retrieval": "semantic adapter and link traversal implemented; 4 mocked-vector checks passed before relocation",
     "live_embeddings": "unverified",
-    "rag": "provider-independent orchestration implemented; 6 mocked checks passed; no live LLM",
-    "handoff": "not implemented",
-    "ai_capture": "not implemented"
+    "rag": "Orchestration and local WebLLM adapter wired to Signal; 6 mocked checks passed; real inference unverified",
+    "handoff": "Implemented same-origin unresolved report transfer with source reference validation; browser roundtrip unverified",
+    "ai_capture": "Conversational draft, clarification and human confirmation wired; 6 capture/handoff validation checks passed; live inference unverified"
   },
-  "next_action": "Wire a real local/server model adapter, verify live embedding and browser behavior, then test full investigation and Intent handoff. Do not replace public demos until validated.",
+  "next_action": "Run relocated tests and browser smoke test on compatible WebGPU hardware; verify model load, capture, investigation, handoff, next retrieval. Compare structured knowledge with equivalent flat documentation using same model after MVP works. Preserve existing URLs until release gate passes.",
   "open_decisions": [
-    "LLM provider/runtime and cost",
-    "relevance threshold based on evaluation"
+    "relevance threshold based on evaluation",
+    "model changes only if minimum product experience fails"
   ],
   "deferred": [
     "employee recommendations",
@@ -40,6 +40,7 @@
     "no secrets in browser",
     "no automatic approval",
     "no unsupported claims",
-    "preserve existing public URLs; release only after end-to-end validation"
+    "preserve existing public URLs; release only after end-to-end validation",
+    "no paid API or hosting required for experiment; prioritize knowledge architecture and usability over speed or model optimization"
   ]
 }
