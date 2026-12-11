@@ -20,7 +20,7 @@
     "integration": "Code-level loop passed using real keyword retrieval, mocked LLM, in-memory storage; browser and live models not verified",
     "guided": "Curated fixed investigation and editable example decision; real shared store, manual capture, handoff and keyword search.",
     "ui": "Minimal shared visual system with progressive disclosure",
-    "orientation": "One clearly labeled fictional scenario, plain-language findings with sources, standalone decision capture, optional handoff and searchable saved records. No model downloads."
+    "orientation": "One clearly labeled fictional scenario, plain-language findings with sources, standalone decision capture, optional handoff and searchable saved records. No model downloads. Signal uses a two-pane investigation desk with persistent question/context and a dedicated findings pane; narrow screens stack and scroll to findings."
   },
   "next_action": "Validate browser guided investigation → capture → save → return and search; publish prototype narrative.",
   "open_decisions": [
