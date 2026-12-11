@@ -42,9 +42,9 @@ External lawyers need document review and commenting with low friction. Access i
 5. Retrieve it in the next investigation.
 
 ## Delivery
-- [x] Candidate schema and synthetic fixture committed (not runtime validated).
-- [ ] Shared persistence and record validation.
-- [ ] Intent conversational extraction and confirmation.
+- [x] Candidate schema and synthetic fixture committed; fixture passes store validation.
+- [x] Shared browser-local persistence and record validation (8 in-memory adapter checks passed; browser not tested).
+- [ ] Intent conversational extraction and confirmation (manual confirmation lab implemented; no AI yet).
 - [ ] Signal embeddings, bounded LLM investigation, citation checks.
 - [ ] Handoff and retrieval of newly captured decisions.
 - [ ] Evaluate recall, citations, unsupported claims, latency and cost.
@@ -52,14 +52,17 @@ External lawyers need document review and commenting with low friction. Access i
 ## Architecture decisions
 | Decision | Why / trade-off |
 |---|---|
-| Shared store | Both products consume the same knowledge; storage/runtime TBD |
+| Shared store | Both products consume the same knowledge; browser localStorage for synthetic lab; backend TBD |
 | Versioned references | Avoid duplicate context and preserve historical rationale; retrieval must resolve links |
 | Separate record types | Preserve evidence vs interpretation vs constraint vs decision without exposing a form |
 | Semantic search baseline | Find paraphrases; compare against existing lexical retrieval |
 | Bounded follow-up retrieval | Adapt without unbounded agents |
 
 ## Boundaries
-Existing demos remain unchanged: Intent uses localStorage and predefined questions; Signal uses lexical retrieval and scripted findings. No live LLM or shared persistence yet. Reuse UI where practical; code migration not decided. Employee suggestions, integrations, production auth and autonomous agents deferred. Never expose credentials in browser code or use confidential data. Before real data: authorization, tenancy, privacy, retention and audit.
+Existing demos remain unchanged: Intent uses localStorage and predefined questions; Signal uses lexical retrieval and scripted findings. No live LLM yet. Separate capture lab implements shared browser-local persistence; not connected to Signal. Reuse UI where practical; code migration not decided. Employee suggestions, integrations, production auth and autonomous agents deferred. Never expose credentials in browser code or use confidential data. Before real data: authorization, tenancy, privacy, retention and audit.
+
+## Development lab
+[Capture lab](../intent/capture-lab.html) · [Store](../knowledge/store.js) · Run `node knowledge/tests.js`. Serve repository root over HTTP. Browser storage is origin-local, not multi-user or safe for confidential data. Manual capture is a temporary test harness; replace with conversational extraction. Eight storage checks executed against an in-memory adapter; browser UI not verified.
 
 ## Acceptance
 Use labeled fictional records. Test paraphrases, missing facts, conflicts, invalid citations, persistence and the full loop. No superiority claims until measured. Model/provider and budget remain open.
