@@ -17,9 +17,11 @@
     "handoff": "Implemented same-origin unresolved report transfer with source reference validation; browser roundtrip unverified",
     "ai_capture": "Conversational draft, clarification and human confirmation wired; 6 capture/handoff validation checks passed; live inference unverified",
     "component_tests": "24 checks rerun successfully against committed source in JS harness",
-    "integration": "Code-level loop passed using real keyword retrieval, mocked LLM, in-memory storage; browser and live models not verified"
+    "integration": "Code-level loop passed using real keyword retrieval, mocked LLM, in-memory storage; browser and live models not verified",
+    "guided": "Default scripted fixture-based investigation and editable decision draft; no model download; syntax checked; browser unverified",
+    "ui": "Minimal shared visual system with progressive disclosure"
   },
-  "next_action": "Run actual browser smoke test on WebGPU-capable desktop with internet. Verify model loading, semantic retrieval, grounded output, human confirmation, handoff and reload. Do not release until verified.",
+  "next_action": "Test instant guided preview on desktop/mobile, then optional live models; verify saved decision and later retrieval. Do not replace original demos until validated.",
   "open_decisions": [
     "relevance threshold based on evaluation",
     "model changes only if minimum product experience fails"
@@ -31,7 +33,7 @@
     "unbounded agents"
   ],
   "canonical_root": "intent-signal/",
-  "legacy_paths": "Original public demos retained at /intent/ and /signal/ with their dependencies and baseline docs; redundant development copies removed. Main unchanged. Public link targets checked in source; live HTTP verification unavailable.",
+  "legacy_paths": "Original public demos unchanged; main also hosts unlisted experimental preview under /preview/intent-signal/.",
   "references": [
     "ARCHITECTURE.md",
     "DECISIONS.md",
@@ -43,7 +45,8 @@
     "no automatic approval",
     "no unsupported claims",
     "preserve existing public URLs; release only after end-to-end validation",
-    "no paid API or hosting required for experiment; prioritize knowledge architecture and usability over speed or model optimization"
+    "no paid API or hosting required for experiment; prioritize knowledge architecture and usability over speed or model optimization",
+    "No model downloads by default; live AI explicitly opt-in; scripted example clearly labeled."
   ],
   "blockers": [
     "Test environment cannot resolve GitHub or download model weights; live browser integration unverified"
