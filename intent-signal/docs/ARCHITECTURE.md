@@ -35,7 +35,7 @@ flowchart TD
 ```
 An embedding is a list of numbers representing aspects of meaning. Semantic search compares those lists, so different words can match similar ideas. Cosine similarity measures directional alignment, not truth or confidence. The model is MiniLM via Transformers.js, intended to run in browser WASM; first use downloads weights. Keyword mode is the comparison baseline. Top three semantic candidates are returned even when weak; threshold calibration is pending. Record text and rationale are embedded; explicit links expand supporting context. [Retrieval code](../knowledge/retrieval.js).
 
-## 4. RAG — next
+## 4. RAG — orchestration implemented
 ```mermaid
 flowchart LR
  Q[Question] --> P[Plan queries]
@@ -45,4 +45,4 @@ flowchart LR
  G --> V[Validate citations and disclose gaps]
  V --> H[Human decision]
 ```
-Retrieval finds information; augmentation supplies it to the model; generation interprets it. Planned: automatic query decomposition, bounded follow-up retrieval, source IDs and uncertainty, no invented facts or automatic decisions. Provider and runtime remain open. Never put secret API keys in browser code. Actual live embeddings and LLM integration are not verified.
+Retrieval finds information; augmentation supplies it to the model; generation interprets it. Implemented provider-independent orchestration: model proposes queries, original question always searched, up to four initial searches and one follow-up, deduplicated records, source-ID validation and unresolved status. A real model adapter and UI integration remain pending. Citation existence does not establish factual support. [Investigation engine](../knowledge/investigation.js). Provider and runtime remain open. Never put secret API keys in browser code. Actual live embeddings and LLM integration are not verified.
