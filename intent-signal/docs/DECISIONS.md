@@ -13,3 +13,5 @@
 | Living docs alongside code | Carry context forward between sessions | No separate manual version log required |
 
 These decisions reflect discussion and implementation to date, not independent customer validation. Current unknowns and next work: [context](CONTEXT.json).
+
+RAG orchestration uses an injected model adapter so model choice can change independently of retrieval. Five searches maximum for the first experiment; citation validation checks IDs, not entailment. No provider chosen or paid service activated. Preserve public URLs and replace demos only after working end-to-end validation.
