@@ -1,0 +1,55 @@
+{
+  "goal": "Help PMs make sense of product knowledge and preserve the reasoning behind new decisions.",
+  "scenario": "Synthetic secure external document sharing for lawyers; minimum friction, authorized access, no manual signup is a PM judgment; email verification not decided.",
+  "scope": [
+    "one shared store",
+    "Intent capture and human confirmation",
+    "Signal natural question and grounded investigation",
+    "new decision available to subsequent investigation"
+  ],
+  "state": {
+    "schema": "implemented",
+    "store": "implemented; 8 in-memory checks passed before relocation",
+    "capture": "manual lab implemented; browser unverified",
+    "retrieval": "semantic adapter and link traversal implemented; 4 mocked-vector checks passed before relocation",
+    "live_embeddings": "unverified",
+    "rag": "Orchestration and local WebLLM adapter wired to Signal; 6 mocked checks passed; real inference unverified",
+    "handoff": "Implemented same-origin unresolved report transfer with source reference validation; browser roundtrip unverified",
+    "ai_capture": "Conversational draft, clarification and human confirmation wired; 6 capture/handoff validation checks passed; live inference unverified",
+    "component_tests": "24 checks rerun successfully against committed source in JS harness",
+    "integration": "Code-level loop passed using real keyword retrieval, mocked LLM, in-memory storage; browser and live models not verified",
+    "guided": "Default scripted fixture-based investigation and editable decision draft; no model download; syntax checked; browser unverified",
+    "ui": "Minimal shared visual system with progressive disclosure",
+    "orientation": "Plain-language problem framing and fictional scenario at entry; both direct app links explain their purpose independently."
+  },
+  "next_action": "Refine main intent-signal/ design and context; test guided experience and live inference before replacing legacy demos. Preserve all established URLs.",
+  "open_decisions": [
+    "relevance threshold based on evaluation",
+    "model changes only if minimum product experience fails"
+  ],
+  "deferred": [
+    "employee recommendations",
+    "enterprise connectors",
+    "production authorization and tenancy",
+    "unbounded agents"
+  ],
+  "canonical_root": "main: intent-signal/",
+  "legacy_paths": "Existing /intent/, /signal/ and /intent/signal.html remain intact as earlier demos. /preview/intent-signal/ and its app URLs redirect to canonical paths. Combined exploration is now listed as in development; live model/browser validation remains pending.",
+  "references": [
+    "ARCHITECTURE.md",
+    "DECISIONS.md",
+    "EVALUATION.md"
+  ],
+  "constraints": [
+    "synthetic data only",
+    "no secrets in browser",
+    "no automatic approval",
+    "no unsupported claims",
+    "preserve existing public URLs; release only after end-to-end validation",
+    "no paid API or hosting required for experiment; prioritize knowledge architecture and usability over speed or model optimization",
+    "No model downloads by default; live AI explicitly opt-in; scripted example clearly labeled."
+  ],
+  "blockers": [
+    "Test environment cannot resolve GitHub or download model weights; live browser integration unverified"
+  ]
+}
