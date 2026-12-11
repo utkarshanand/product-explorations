@@ -15,3 +15,7 @@
 These decisions reflect discussion and implementation to date, not independent customer validation. Current unknowns and next work: [context](CONTEXT.json).
 
 RAG orchestration uses an injected model adapter so model choice can change independently of retrieval. Five searches maximum for the first experiment; citation validation checks IDs, not entailment. No provider chosen or paid service activated. Preserve public URLs and replace demos only after working end-to-end validation.
+
+| Browser-local Qwen + WebLLM | No paid API; enough model capability to test knowledge workflow | WebGPU and model download required; quality/speed unverified |
+| Prioritize knowledge architecture over optimization | Experiment tests end-user value, not model benchmarks | Minimum groundedness and usability still required |
+| Temporary unresolved report handoff | Close loop without backend | Single browser; report not persisted as a first-class record yet |
