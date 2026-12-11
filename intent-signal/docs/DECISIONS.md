@@ -1,0 +1,15 @@
+# Why we built it this way
+| Decision | Why | Alternative / trade-off |
+|---|---|---|
+| Greenfield knowledge design | Avoid reconstructing scattered rationale after the fact | Enterprise retrofitting deferred |
+| Two apps, one knowledge store | Capture and investigation reinforce each other | Separate stores require sync |
+| Simple human input | Avoid replacing PRDs with more fields | Manual lab is temporary |
+| Evidence, judgment, constraint, decision separate | Different claims have different authority | More references to resolve |
+| Exact revision references | Reuse context and preserve historical reasoning | Inline copies are simpler but can diverge |
+| Browser localStorage for lab | No infrastructure cost | Same-origin, single browser; no multi-user durability |
+| MiniLM semantic retrieval + keyword baseline | Test paraphrases and compare against exact words | Live model performance unverified |
+| Bounded dynamic investigation | Adapt without unbounded complexity | Fixed plan too rigid; autonomous agents deferred |
+| Human approves decisions | AI supports judgment, does not own it | No automatic approval |
+| Living docs alongside code | Carry context forward between sessions | No separate manual version log required |
+
+These decisions reflect discussion and implementation to date, not independent customer validation. Current unknowns and next work: [context](CONTEXT.json).
