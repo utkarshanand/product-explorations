@@ -23,4 +23,6 @@ flowchart LR
 ## Run locally
 From repository root: `python3 -m http.server 8000`. Open `http://localhost:8000/intent-signal/apps/intent/capture-lab.html` or `http://localhost:8000/intent-signal/apps/signal/retrieval-lab.html` on the same origin. Synthetic data only. Run `node intent-signal/knowledge/tests.js` and `node intent-signal/knowledge/retrieval-tests.js`.
 
-Original public demos remain at /intent/ and /signal/ for resume and portfolio compatibility; redundant development copies removed. Develop only here. No live LLM yet. See [context](docs/CONTEXT.json) before making changes.
+Original public demos remain at /intent/ and /signal/ for resume and portfolio compatibility; redundant development copies removed. Develop only here. Browser-local LLM integration is implemented but real inference remains unverified. See [context](docs/CONTEXT.json) before making changes.
+
+Run additional checks: `node intent-signal/knowledge/investigation-tests.js` and `node intent-signal/knowledge/capture-tests.mjs`. First model use needs internet and WebGPU-compatible desktop browser. No paid API keys required.
