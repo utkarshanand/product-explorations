@@ -5,7 +5,7 @@ export function makeLocalModel(onProgress=()=>{}){
  const instructions={
  plan:'Return {"queries":["search query"]} with at most three focused queries covering dependencies, constraints and relevant prior decisions.',
  review:'Return {"followup":null} or {"followup":"one new search query"} if a material gap warrants another search.',
- synthesize:'Return {"findings":[{"kind":"evidence|inference|conflict","text":"claim","refs":["ID@revision"]}],"gaps":["unknown"]}. Use exactly one allowed kind per finding. Cite only supplied records, distinguish proposals from approved decisions, do not invent facts or claim completeness. Empty findings are allowed.',
+ synthesize:'Return {"findings":[{"kind":"evidence|inference|conflict","text":"claim","refs":["ID@revision"]}],"gaps":["unknown"]}. Use exactly one allowed kind per finding. Cite only supplied records, distinguish proposals from approved decisions, do not invent facts or claim completeness. Every finding must explain in plain language what is known and why it matters to the question. For a conflict, state the existing constraint, the proposed change, their practical incompatibility or tension, and any unresolved dependency. Do not imply that authentication requires manual signup unless the evidence says so. Distinguish facts from implications and unknowns. Avoid vague phrases like in tension with unless you explain exactly how. Keep references separate from text. Empty findings are allowed.',
  capture:'Return {"decision":"...","rationale":"...","refs":["ID@revision"],"question":null} or a focused clarification in question if the decision or why is missing. Do not invent evidence. Only link supplied records. Human confirmation is required.'
  };
  async function engine(){

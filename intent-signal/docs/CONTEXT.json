@@ -20,9 +20,9 @@
     "integration": "Code-level loop passed using real keyword retrieval, mocked LLM, in-memory storage; browser and live models not verified",
     "guided": "Default scripted fixture-based investigation and editable decision draft; no model download; syntax checked; browser unverified",
     "ui": "Minimal shared visual system with progressive disclosure",
-    "orientation": "Plain-language problem framing and fictional scenario at entry; both direct app links explain their purpose independently."
+    "orientation": "Compact product entry points and knowledge-loop explanation; findings use plain-language implications with expandable source references."
   },
-  "next_action": "Refine main intent-signal/ design and context; test guided experience and live inference before replacing legacy demos. Preserve all established URLs.",
+  "next_action": "Verify guided browser roundtrip and redirects; test live model synthesis quality before claiming validated results.",
   "open_decisions": [
     "relevance threshold based on evaluation",
     "model changes only if minimum product experience fails"
@@ -34,7 +34,7 @@
     "unbounded agents"
   ],
   "canonical_root": "main: intent-signal/",
-  "legacy_paths": "Existing /intent/, /signal/ and /intent/signal.html remain intact as earlier demos. /preview/intent-signal/ and its app URLs redirect to canonical paths. Combined exploration is now listed as in development; live model/browser validation remains pending.",
+  "legacy_paths": "Old /intent/, /signal/ and /intent/signal.html now redirect to canonical simplified apps; originals archived under legacy/. Existing links preserved.",
   "references": [
     "ARCHITECTURE.md",
     "DECISIONS.md",
