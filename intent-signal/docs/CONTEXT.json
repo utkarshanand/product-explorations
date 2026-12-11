@@ -20,7 +20,7 @@
     "integration": "Code-level loop passed using real keyword retrieval, mocked LLM, in-memory storage; browser and live models not verified",
     "guided": "Default scripted fixture-based investigation and editable decision draft; no model download; syntax checked; browser unverified",
     "ui": "Minimal shared visual system with progressive disclosure",
-    "orientation": "Compact product entry points and knowledge-loop explanation; findings use plain-language implications with expandable source references. Both apps expose the shared workflow, explicit handoff receipt and save-to-Signal feedback; Signal surfaces actual saved decisions separately from its scripted demo."
+    "orientation": "Compact product entry points and knowledge-loop explanation; findings use plain-language implications with expandable source references. Both apps expose the shared workflow, explicit handoff receipt and save-to-Signal feedback; Signal surfaces actual saved decisions separately from its scripted demo. Intent opens as a standalone decision workspace, with optional example, manual capture and opt-in local AI. Signal handoff is explicitly activated by its transition link; shared-knowledge note replaces numbered flow."
   },
   "next_action": "Verify guided browser roundtrip and redirects; test live model synthesis quality before claiming validated results.",
   "open_decisions": [
